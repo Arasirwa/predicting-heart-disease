@@ -3,8 +3,15 @@ __pycache__/
 *.pyo
 *.pyd
 .ipynb_checkpoints/
-data/
 .env
 .DS_Store
 **/.DS_Store
 catboost_info/
+
+# Competition data (download from Kaggle, see data/README.md)
+data/*
+!data/README.md
+
+# Generated submissions
+submissions/*
+!submissions/.gitkeep
